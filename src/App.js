@@ -374,33 +374,33 @@ export default function App() {
     setStatusMsg("Sending...");
 
     try {
-      const response = await fetch("https://api.web3forms.com/submit", {
+      const response = await fetch("https://formsubmit.co/ajax/nehakalwar192@gmail.com", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
           Accept: "application/json",
         },
         body: JSON.stringify({
-          access_key: "YOUR_ACCESS_KEY_HERE",
           name: formState.name,
           email: formState.email,
           message: formState.message,
-          subject: `New Portfolio Message from ${formState.name}`,
+          _subject: `New Portfolio Message from ${formState.name}`,
+          _captcha: "false",
         }),
       });
 
       const result = await response.json();
-      if (result.success) {
-        setStatusMsg("Message Sent Successfully!");
+      if (result.success === "true" || result.success === true) {
+        setStatusMsg("Message Sent! Check Gmail to Activate");
         setFormState({ name: "", email: "", message: "" });
       } else {
-        setStatusMsg("Failed to send. Please try again.");
+        setStatusMsg("Failed to send. Try again.");
       }
     } catch (error) {
-      setStatusMsg("Network error. Please try again.");
+      setStatusMsg("Network error. Try again.");
     }
 
-    setTimeout(() => setStatusMsg(""), 4000);
+    setTimeout(() => setStatusMsg(""), 5000);
   };
 
   return (
