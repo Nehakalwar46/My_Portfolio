@@ -348,7 +348,7 @@ export default function App() {
   const [activeNav, setActiveNav] = useState("home");
   const [menuOpen, setMenuOpen] = useState(false);
   const [formState, setFormState] = useState({ name: "", email: "", message: "" });
-  const [sentNotice, setSentNotice] = useState(false);
+  const [statusMsg, setStatusMsg] = useState("");
 
   useEffect(() => {
     const onScroll = () => {
@@ -369,15 +369,38 @@ export default function App() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  const handleFormSubmit = (e) => {
+  const handleFormSubmit = async (e) => {
     e.preventDefault();
-    const subject = encodeURIComponent(`Portfolio Inquiry from ${formState.name || "Visitor"}`);
-    const body = encodeURIComponent(
-      `Name: ${formState.name}\nEmail: ${formState.email}\n\nMessage:\n${formState.message}`
-    );
-    window.location.href = `mailto:${data.email}?subject=${subject}&body=${body}`;
-    setSentNotice(true);
-    setTimeout(() => setSentNotice(false), 3000);
+    setStatusMsg("Sending...");
+
+    try {
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          access_key: "YOUR_ACCESS_KEY_HERE",
+          name: formState.name,
+          email: formState.email,
+          message: formState.message,
+          subject: `New Portfolio Message from ${formState.name}`,
+        }),
+      });
+
+      const result = await response.json();
+      if (result.success) {
+        setStatusMsg("Message Sent Successfully!");
+        setFormState({ name: "", email: "", message: "" });
+      } else {
+        setStatusMsg("Failed to send. Please try again.");
+      }
+    } catch (error) {
+      setStatusMsg("Network error. Please try again.");
+    }
+
+    setTimeout(() => setStatusMsg(""), 4000);
   };
 
   return (
@@ -718,6 +741,7 @@ export default function App() {
           <form className="danger-form-card" onSubmit={handleFormSubmit}>
             <input
               type="text"
+              name="name"
               placeholder="Your Name"
               className="danger-input"
               required
@@ -726,6 +750,7 @@ export default function App() {
             />
             <input
               type="email"
+              name="email"
               placeholder="Your Email"
               className="danger-input"
               required
@@ -734,6 +759,7 @@ export default function App() {
             />
             <textarea
               rows="5"
+              name="message"
               placeholder="Your Message"
               className="danger-input"
               required
@@ -741,7 +767,7 @@ export default function App() {
               onChange={(e) => setFormState({ ...formState, message: e.target.value })}
             />
             <button type="submit" className="btn-crimson-solid">
-              {sentNotice ? "Opening Mail Client..." : "Send Message"}
+              {statusMsg || "Send Message"}
             </button>
           </form>
         </div>
