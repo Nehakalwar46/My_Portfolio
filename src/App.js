@@ -15,7 +15,7 @@ const data = {
     "Full-Stack Web Development",
   ],
   email: "nehakalwar192@gmail.com",
-  phone: "+91 9341212821",
+  phone: "+91 9341212821 | +977 9824282474",
   location: "Chandigarh, Mohali, India",
   github: "https://github.com/Nehakalwar46",
   linkedin: "https://www.linkedin.com/in/neha-kalwar/",
@@ -36,30 +36,28 @@ const data = {
     },
     {
       company: "Bytelog Solutions",
-      role: "Web Development Intern · Full-time",
+      role: "Web Development Intern",
       duration: "Jan 2025 - Jun 2025",
-      location: "Himachal Pradesh, India · Remote",
+      location: "Himachal Pradesh, India",
       points: [
-        "Developed and maintained responsive web applications and user-friendly interfaces.",
-        "Debugged frontend and backend functionality across web modules.",
+        "Developed and maintained responsive web applications, implementing user-friendly interfaces and efficient functionality while gaining hands-on experience in modern web development and debugging.",
       ],
     },
     {
       company: "New Popular English Language and Computer Institute",
       role: "Accountant",
       duration: "April 2020 - Feb 2023",
-      location: "Birgunj, Nepal",
+      location: "Linkroad-Birgunj",
       points: [
-        "Managed complex institutional accounts, implemented efficient financial systems, and maintained accurate records.",
-        "Recognized for financial discipline, teamwork, and problem-solving in professional environments.",
+        "Dedicated and competent Accountant with over two years of experience at a leading educational institute. Proven track record in managing complex accounts, implementing efficient financial systems, and maintaining accurate records.",
       ],
     },
   ],
   projects: [
     {
-      title: "Custom Zoho Enterprise Workflows",
-      tech: ["Zoho Creator", "Deluge", "REST APIs", "Zoho CRM", "Zoho Books"],
-      desc: "Automated business workflows and API integrations syncing modules, forms, UI templates, and database schemas for enterprise operations.",
+      title: "Clinic Management System",
+      tech: ["Zoho Creator", "Deluge", "Database Schema Design"],
+      desc: "Architected a multi-module clinic ERP with a 360-degree Patient EMR Detail View linking appointments, consultations, lab diagnostics, and billing via relational lookups, powered by automated Deluge clinical workflows.",
       codeUrl: "https://www.linkedin.com/in/neha-kalwar/",
     },
     {
@@ -76,48 +74,124 @@ const data = {
     },
   ],
   skills: {
-    "Zoho & Automation": [
-      "Zoho Creator Low-Code Platform",
-      "Deluge",
-      "Zoho",
-      "Customer Relationship Management (CRM)",
-      "Workflow Automation",
+    "Programming Languages": ["Python", "Java", "JavaScript", "C", "PHP", "Deluge"],
+    "Zoho & Tools": [
+      "Zoho Creator",
+      "Zoho CRM",
+      "Zoho Books",
+      "VS Code",
+      "Anaconda",
+      "Jupyter Notebook",
+      "Canva",
     ],
-    "Web & APIs": [
-      "Web Development",
-      "React.js",
-      "JavaScript",
-      "REST APIs",
-      "HTML5 & CSS3",
-    ],
-    "Programming & Databases": [
-      "Database Management System (DBMS)",
-      "SQL",
-      "Python",
-      "Java",
-      "PHP",
-      "C",
-      "MySQL",
-      "MongoDB",
-    ],
-    "Tools & Platforms": ["VS Code", "Git & GitHub", "Anaconda", "Jupyter Notebook", "Canva"],
+    "Frontend & Backend": ["React.js", "REST APIs", "HTML5 & CSS3", "Workflow Automation"],
+    Databases: ["MongoDB", "MySQL", "Database Schema Design"],
   },
   education: [
     {
-      degree: "Bachelor in Information Management, Information Technology",
-      school: "Birgunj Public College, Nepal",
-      duration: "Mar 2022 – Feb 2026",
+      degree: "Bachelor of Information Management (BIT-M)",
+      school: "Birgunj Institute of Management",
+      duration: "2021 - 2026",
     },
     {
       degree: "+2, Management",
-      school: "Birgunj Public College (Senior High School)",
-      duration: "2019 - 2022",
+      school: "Birgunj Public College",
+      duration: "2019 - 2021",
     },
   ],
   achievements: ["1st Runner-Up — 2nd 'IT Hunt Quiz Competition 2024'"],
 };
 
-const orbitBadges = ["ZOHO", "DELUGE", "REACT", "JS", "API", "DBMS", "CRM"];
+const orbitSkills = [
+  { id: "zoho", label: "Zoho Creator & CRM", color: "#ff3b3b" },
+  { id: "react", label: "React.js", color: "#61dafb" },
+  { id: "js", label: "JavaScript", color: "#f7df1e" },
+  { id: "python", label: "Python", color: "#3776ab" },
+  { id: "java", label: "Java", color: "#f89820" },
+  { id: "php", label: "PHP", color: "#777bb4" },
+  { id: "db", label: "SQL & Databases", color: "#10b981" },
+];
+
+function SkillOrbitIcon({ id, color }) {
+  const props = { width: 20, height: 20, viewBox: "0 0 24 24", fill: "none" };
+  switch (id) {
+    case "react":
+      return (
+        <svg {...props} stroke={color} strokeWidth="1.7">
+          <circle cx="12" cy="12" r="2.2" fill={color} />
+          <ellipse cx="12" cy="12" rx="10" ry="4.2" />
+          <ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(60 12 12)" />
+          <ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(120 12 12)" />
+        </svg>
+      );
+    case "js":
+      return (
+        <svg {...props}>
+          <rect x="2" y="2" width="20" height="20" rx="4" fill={color} />
+          <text
+            x="6.5"
+            y="17.5"
+            fill="#070707"
+            fontSize="10.5"
+            fontWeight="900"
+            fontFamily="Sora, sans-serif"
+          >
+            JS
+          </text>
+        </svg>
+      );
+    case "python":
+      return (
+        <svg {...props} stroke={color} strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M12 3c-3.5 0-4 1.5-4 3.5V9h6v1.5H6.5C4.5 10.5 3 11.8 3 14.5S4.5 18 6.5 18H8v-2.2c0-1.8 1.5-3.3 3.3-3.3h4.2c1.5 0 2.5-1 2.5-2.5V6.5C18 4.5 16.5 3 12 3z" />
+          <circle cx="10" cy="6" r="0.9" fill={color} />
+          <path d="M12 21c3.5 0 4-1.5 4-3.5V15h-6v-1.5h7.5c2 0 3.5-1.3 3.5-4S19.5 6 17.5 6H16v2.2c0 1.8-1.5 3.3-3.3 3.3H8.5c-1.5 0-2.5 1-2.5 2.5v3.5C6 19.5 7.5 21 12 21z" />
+          <circle cx="14" cy="18" r="0.9" fill={color} />
+        </svg>
+      );
+    case "java":
+      return (
+        <svg {...props} stroke={color} strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M5 13h11v3a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4v-3z" />
+          <path d="M16 14h2a2 2 0 0 1 0 4h-2" />
+          <path d="M8 9c0-1.5 2-2 2-3.5M12 9c0-1.5 2-2 2-3.5" />
+        </svg>
+      );
+    case "php":
+      return (
+        <svg {...props}>
+          <ellipse cx="12" cy="12" rx="10.5" ry="6.5" fill={color} />
+          <text
+            x="4.6"
+            y="14.5"
+            fill="#ffffff"
+            fontSize="7.5"
+            fontWeight="900"
+            fontFamily="Sora, sans-serif"
+          >
+            php
+          </text>
+        </svg>
+      );
+    case "db":
+      return (
+        <svg {...props} stroke={color} strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+          <ellipse cx="12" cy="5" rx="8" ry="3" />
+          <path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5" />
+          <path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3" />
+        </svg>
+      );
+    default:
+      return (
+        <svg {...props} stroke="#ff002b" strokeWidth="1.7" strokeLinejoin="round">
+          <rect x="3" y="4" width="7" height="7" rx="1.5" fill="rgba(255,0,43,0.22)" />
+          <rect x="14" y="4" width="7" height="7" rx="1.5" fill="rgba(255,0,43,0.22)" />
+          <rect x="3" y="14" width="7" height="7" rx="1.5" fill="rgba(255,0,43,0.22)" />
+          <rect x="14" y="14" width="7" height="7" rx="1.5" fill="rgba(255,0,43,0.22)" />
+        </svg>
+      );
+  }
+}
 
 function CrimsonDangerCanvas() {
   const ref = useRef(null);
@@ -375,7 +449,7 @@ export default function App() {
             </div>
             <p className="hero-desc">{data.about}</p>
             <div className="hero-btn-group">
-              <a href={resumedownload} download className="btn-crimson-solid">
+              <a href={resumedownload} download="Main_Resume.pdf" className="btn-crimson-solid">
                 Download Resume
               </a>
               <a href={data.linkedin} target="_blank" rel="noreferrer" className="btn-crimson-outline">
@@ -386,18 +460,19 @@ export default function App() {
 
           <div className="avatar-orbit-stage">
             <div className="orbit-ring">
-              {orbitBadges.map((badge, idx) => {
-                const angle = (idx / orbitBadges.length) * 2 * Math.PI;
+              {orbitSkills.map((skill, idx) => {
+                const angle = (idx / orbitSkills.length) * 2 * Math.PI;
                 const radius = 152;
                 const x = Math.cos(angle) * radius + 150;
                 const y = Math.sin(angle) * radius + 150;
                 return (
                   <div
-                    key={badge}
+                    key={skill.id}
                     className="orbit-node"
+                    title={skill.label}
                     style={{ left: `${x}px`, top: `${y}px` }}
                   >
-                    {badge}
+                    <SkillOrbitIcon id={skill.id} color={skill.color} />
                   </div>
                 );
               })}
@@ -455,7 +530,7 @@ export default function App() {
               <div className="danger-mini-box">
                 <h4>Core Stack &amp; Honors</h4>
                 <p style={{ marginBottom: 10 }}>
-                  Zoho Creator, Deluge, CRM, Workflow Automation, REST APIs, DBMS, React.js &amp; JavaScript.
+                  Zoho Creator, Deluge, Zoho CRM, Zoho Books, React.js, Python, Java, JavaScript, PHP, MySQL &amp; MongoDB.
                 </p>
                 <p style={{ color: "#fca5a5", fontWeight: 600 }}>{data.achievements[0]}</p>
               </div>
@@ -621,7 +696,7 @@ export default function App() {
               <a href={`mailto:${data.email}`} className="contact-circle-btn" aria-label="Email">
                 @
               </a>
-              <a href={resumedownload} download className="contact-circle-btn" aria-label="Resume">
+              <a href={resumedownload} download="Main_Resume.pdf" className="contact-circle-btn" aria-label="Resume">
                 CV
               </a>
             </div>
