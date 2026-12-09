@@ -15,7 +15,7 @@ const data = {
     "Full-Stack Web Development",
   ],
   email: "nehakalwar192@gmail.com",
-  phone: "+977-9824282474",
+  phone: "+91 9341212821",
   location: "Chandigarh, Mohali, India",
   github: "https://github.com/Nehakalwar46",
   linkedin: "https://www.linkedin.com/in/neha-kalwar/",
