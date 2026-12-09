@@ -8,30 +8,64 @@ const data = {
   brandPrefix: "n",
   brandRest: "eha.",
   name: "Neha Kalwar",
-  taglines: ["Web Development", "Frontend Engineering", "Full-Stack Systems"],
+  taglines: [
+    "Zoho Developer",
+    "Software Developer",
+    "Custom Business Applications",
+    "Full-Stack Web Development",
+  ],
   email: "nehakalwar192@gmail.com",
   phone: "+977-9824282474",
-  location: "Chandigarh, India",
+  location: "Chandigarh, Mohali, India",
   github: "https://github.com/Nehakalwar46",
-  quote: "A curious mind never retires.",
+  linkedin: "https://www.linkedin.com/in/neha-kalwar/",
+  quote: "Building smarter solutions for your business — a curious mind never retires.",
   about:
-    "I am a hardworking and curious individual passionate about web development. I enjoy turning ideas into reality through code and creating simple, attractive, and user-friendly websites. I am constantly learning and improving myself to become a better developer every day.",
+    "Passionate Software Developer with hands-on experience in building scalable custom applications within the Zoho ecosystem (Zoho Creator, Deluge, Books/CRM integrations). Focused on automating complex business workflows, designing efficient database architectures, and developing clean web solutions. Always eager to solve real-world problems and collaborate on impactful engineering projects.",
   experience: [
+    {
+      company: "SAVANTX TECHNOLOGIES PRIVATE LIMITED",
+      role: "Zoho Developer · Full-time",
+      duration: "Jul 2025 - Present",
+      location: "Chandigarh, Mohali · On-site",
+      points: [
+        "Developing enterprise applications and business workflows using Zoho Creator and Deluge scripting.",
+        "Building automated API integrations and data synchronization across modules.",
+        "Designing custom forms, UI templates, and managing database schema logic.",
+      ],
+    },
+    {
+      company: "Bytelog Solutions",
+      role: "Web Development Intern · Full-time",
+      duration: "Jan 2025 - Jun 2025",
+      location: "Himachal Pradesh, India · Remote",
+      points: [
+        "Developed and maintained responsive web applications and user-friendly interfaces.",
+        "Debugged frontend and backend functionality across web modules.",
+      ],
+    },
     {
       company: "New Popular English Language and Computer Institute",
       role: "Accountant",
       duration: "April 2020 - Feb 2023",
+      location: "Birgunj, Nepal",
       points: [
-        "Dedicated and competent Accountant with over two years of experience at a leading educational institute. Proven track record in managing complex accounts, implementing efficient financial systems, and maintaining accurate records.",
-        "Recognized for strong work ethics, responsibility, and loyalty toward organizational goals. Skilled in teamwork, problem-solving, and maintaining financial discipline in professional environments.",
+        "Managed complex institutional accounts, implemented efficient financial systems, and maintained accurate records.",
+        "Recognized for financial discipline, teamwork, and problem-solving in professional environments.",
       ],
     },
   ],
   projects: [
     {
+      title: "Custom Zoho Enterprise Workflows",
+      tech: ["Zoho Creator", "Deluge", "REST APIs", "Zoho CRM", "Zoho Books"],
+      desc: "Automated business workflows and API integrations syncing modules, forms, UI templates, and database schemas for enterprise operations.",
+      codeUrl: "https://www.linkedin.com/in/neha-kalwar/",
+    },
+    {
       title: "My Portfolio",
       tech: ["React.js", "CSS3", "Animations"],
-      desc: "Personal dark-neon portfolio website showcasing skills, projects, and achievements with interactive particle physics and responsive design.",
+      desc: "Personal dark-crimson portfolio website showcasing skills, projects, and experience with interactive particle physics and responsive design.",
       codeUrl: "https://github.com/Nehakalwar46",
     },
     {
@@ -42,16 +76,37 @@ const data = {
     },
   ],
   skills: {
-    "Programming Languages": ["SQL", "JavaScript", "Java", "Python", "C", "PHP"],
-    "Frontend & UI": ["React.js", "HTML5", "CSS3", "Responsive Design"],
-    "Backend & Database": ["REST APIs", "MongoDB", "MySQL"],
-    "Tools & Platforms": ["VS Code", "Anaconda", "Jupyter Notebook", "Canva"],
+    "Zoho & Automation": [
+      "Zoho Creator Low-Code Platform",
+      "Deluge",
+      "Zoho",
+      "Customer Relationship Management (CRM)",
+      "Workflow Automation",
+    ],
+    "Web & APIs": [
+      "Web Development",
+      "React.js",
+      "JavaScript",
+      "REST APIs",
+      "HTML5 & CSS3",
+    ],
+    "Programming & Databases": [
+      "Database Management System (DBMS)",
+      "SQL",
+      "Python",
+      "Java",
+      "PHP",
+      "C",
+      "MySQL",
+      "MongoDB",
+    ],
+    "Tools & Platforms": ["VS Code", "Git & GitHub", "Anaconda", "Jupyter Notebook", "Canva"],
   },
   education: [
     {
-      degree: "Bachelor of Information Management (BIT-M)",
-      school: "Birgunj Institute Of Management (Graduate College)",
-      duration: "2022 - 2026",
+      degree: "Bachelor in Information Management, Information Technology",
+      school: "Birgunj Public College, Nepal",
+      duration: "Mar 2022 – Feb 2026",
     },
     {
       degree: "+2, Management",
@@ -62,7 +117,7 @@ const data = {
   achievements: ["1st Runner-Up — 2nd 'IT Hunt Quiz Competition 2024'"],
 };
 
-const orbitBadges = ["REACT", "JS", "PY", "JAVA", "SQL", "PHP", "API"];
+const orbitBadges = ["ZOHO", "DELUGE", "REACT", "JS", "API", "DBMS", "CRM"];
 
 function CrimsonDangerCanvas() {
   const ref = useRef(null);
@@ -296,6 +351,11 @@ export default function App() {
               <path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.42-4.04-1.42-.55-1.38-1.33-1.75-1.33-1.75-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.23 1.84 1.23 1.08 1.84 2.82 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.66-.3-5.46-1.33-5.46-5.93 0-1.31.47-2.37 1.23-3.21-.12-.31-.53-1.53.12-3.18 0 0 1-.32 3.3 1.22a11.5 11.5 0 0 1 6 0c2.3-1.54 3.3-1.22 3.3-1.22.65 1.65.24 2.87.12 3.18.76.84 1.23 1.9 1.23 3.21 0 4.61-2.81 5.63-5.49 5.93.43.37.81 1.1.81 2.23v3.3c0 .32.22.7.83.58A12 12 0 0 0 12 .5Z" />
             </svg>
           </a>
+          <a href={data.linkedin} target="_blank" rel="noreferrer" className="nav-social-icon" aria-label="LinkedIn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+            </svg>
+          </a>
           <a href={`mailto:${data.email}`} className="nav-social-icon" aria-label="Email">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
               <path d="M2 5.5A3.5 3.5 0 0 1 5.5 2h13A3.5 3.5 0 0 1 22 5.5v13a3.5 3.5 0 0 1-3.5 3.5h-13A3.5 3.5 0 0 1 2 18.5v-13Zm3.2 1.3 6.8 5.36 6.8-5.36H5.2Zm13.3 10.7V8.9L12.8 13.4a1.33 1.33 0 0 1-1.6 0L5.5 8.9v8.6c0 .72.58 1.3 1.3 1.3h10.4c.72 0 1.3-.58 1.3-1.3Z" />
@@ -318,8 +378,8 @@ export default function App() {
               <a href={resumedownload} download className="btn-crimson-solid">
                 Download Resume
               </a>
-              <a href="#contact" className="btn-crimson-outline">
-                Contact Me
+              <a href={data.linkedin} target="_blank" rel="noreferrer" className="btn-crimson-outline">
+                LinkedIn Profile
               </a>
             </div>
           </div>
@@ -362,18 +422,29 @@ export default function App() {
 
           <div>
             <p style={{ color: "#d1d5db", fontSize: 15.5, lineHeight: 1.8, marginBottom: 14 }}>
-              Hi! I&apos;m <strong style={{ color: "#fff" }}>{data.name}</strong>, a passionate and curious Web Developer based in{" "}
+              Hi! I&apos;m <strong style={{ color: "#fff" }}>{data.name}</strong>, a Zoho Developer &amp; Software Developer based in{" "}
               <span style={{ color: "#ff002b", fontWeight: 600 }}>{data.location}</span>.
             </p>
             <p style={{ color: "#9ca3af", fontSize: 15, lineHeight: 1.8 }}>
-              {data.about} My philosophy: <em style={{ color: "#fca5a5" }}>&ldquo;{data.quote}&rdquo;</em>
+              {data.about}
             </p>
 
             <div className="about-mini-cards">
               <div className="danger-mini-box">
+                <h4>Experience</h4>
+                {data.experience.map((exp) => (
+                  <div key={exp.company} style={{ marginBottom: 10 }}>
+                    <p style={{ color: "#fff", fontWeight: 600 }}>{exp.duration}</p>
+                    <p style={{ color: "#fca5a5", fontWeight: 600 }}>{exp.role}</p>
+                    <p style={{ fontSize: 11.5 }}>{exp.company}</p>
+                  </div>
+                ))}
+              </div>
+
+              <div className="danger-mini-box">
                 <h4>Education</h4>
                 {data.education.map((edu) => (
-                  <div key={edu.degree} style={{ marginBottom: 8 }}>
+                  <div key={edu.degree} style={{ marginBottom: 10 }}>
                     <p style={{ color: "#fff", fontWeight: 600 }}>{edu.duration}</p>
                     <p>{edu.degree}</p>
                     <p style={{ fontSize: 11.5, color: "#9ca3af" }}>{edu.school}</p>
@@ -382,20 +453,9 @@ export default function App() {
               </div>
 
               <div className="danger-mini-box">
-                <h4>Experience</h4>
-                {data.experience.map((exp) => (
-                  <div key={exp.company}>
-                    <p style={{ color: "#fff", fontWeight: 600 }}>{exp.duration}</p>
-                    <p style={{ color: "#fca5a5", fontWeight: 600 }}>{exp.role}</p>
-                    <p style={{ fontSize: 12, marginTop: 4 }}>{exp.company}</p>
-                  </div>
-                ))}
-              </div>
-
-              <div className="danger-mini-box">
                 <h4>Core Stack &amp; Honors</h4>
-                <p style={{ marginBottom: 8 }}>
-                  React.js, JavaScript, Python, Java, PHP, SQL, MongoDB &amp; MySQL.
+                <p style={{ marginBottom: 10 }}>
+                  Zoho Creator, Deluge, CRM, Workflow Automation, REST APIs, DBMS, React.js &amp; JavaScript.
                 </p>
                 <p style={{ color: "#fca5a5", fontWeight: 600 }}>{data.achievements[0]}</p>
               </div>
@@ -476,7 +536,7 @@ export default function App() {
                     Live / Preview
                   </a>
                   <a
-                    href={project.codeUrl}
+                    href={data.github}
                     target="_blank"
                     rel="noreferrer"
                     className="btn-crimson-outline"
@@ -533,7 +593,7 @@ export default function App() {
         <div className="contact-grid">
           <div>
             <p style={{ color: "#d1d5db", fontSize: 15.5, lineHeight: 1.75, marginBottom: 28 }}>
-              Let&apos;s collaborate! I am always open to discussing exciting web development projects and new opportunities.
+              Let&apos;s connect &amp; collaborate! I am open to discussing custom business applications, Zoho solutions, and web development opportunities.
             </p>
 
             <div className="contact-info-item">
@@ -552,6 +612,9 @@ export default function App() {
             </div>
 
             <div style={{ display: "flex", gap: 14, marginTop: 26 }}>
+              <a href={data.linkedin} target="_blank" rel="noreferrer" className="contact-circle-btn" aria-label="LinkedIn">
+                in
+              </a>
               <a href={data.github} target="_blank" rel="noreferrer" className="contact-circle-btn" aria-label="GitHub">
                 GH
               </a>
