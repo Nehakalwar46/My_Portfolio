@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import "./App.css";
 import profilePhoto from "./assets/profile.jpeg";
 import contactp from "./assets/contact.gif";
-import resumedownload from "./assets/Resume_Neha_Kalwar.pdf";
+import resumedownload from "./assets/Main_Resume.pdf";
 
 const data = {
   brandPrefix: "n",
@@ -111,7 +111,7 @@ const data = {
     {
       degree: "+2, Management",
       school: "Birgunj Public College (Senior High School)",
-      duration: "2020 - 2022",
+      duration: "2019 - 2022",
     },
   ],
   achievements: ["1st Runner-Up — 2nd 'IT Hunt Quiz Competition 2024'"],
