@@ -15,14 +15,17 @@ const data = {
     "Full-Stack Web Development",
   ],
   email: "nehakalwar192@gmail.com",
-  phone: "+91 9341212821 | +977 9824282474",
+  phone: "+91 9341212821",
   location: "Chandigarh, Mohali, India",
   github: "https://github.com/Nehakalwar46",
   linkedin: "https://www.linkedin.com/in/neha-kalwar/",
   quote: "Building smarter solutions for your business — a curious mind never retires.",
   about:
     "Passionate Software Developer with hands-on experience in building scalable custom applications within the Zoho ecosystem (Zoho Creator, Deluge, Books/CRM integrations). Focused on automating complex business workflows, designing efficient database architectures, and developing clean web solutions. Always eager to solve real-world problems and collaborate on impactful engineering projects.",
-  experience: [
+  aboutMe:
+    "My journey into software engineering is backed by a unique edge: over two years of hands-on experience managing complex financial systems as an Accountant before transitioning full-time into web and enterprise development. Today, I specialize in architecting custom ERPs, relational database schemas, and Deluge automations across Zoho Creator, CRM, and Books—alongside building responsive React and PHP/MySQL web applications. Understanding both the business numbers and the code lets me build systems that genuinely solve operational bottlenecks.",
+  
+    experience: [
     {
       company: "SAVANTX TECHNOLOGIES PRIVATE LIMITED",
       role: "Zoho Developer · Full-time",
@@ -524,7 +527,7 @@ export default function App() {
               <span style={{ color: "#ff002b", fontWeight: 600 }}>{data.location}</span>.
             </p>
             <p style={{ color: "#9ca3af", fontSize: 15, lineHeight: 1.8 }}>
-              {data.about}
+              {data.aboutMe}
             </p>
 
             <div className="about-mini-cards">
