@@ -376,30 +376,43 @@ export default function App() {
     e.preventDefault();
     setStatusMsg("Sending...");
 
+    const templateParams = {
+      name: formState.name,
+      email: formState.email,
+      title: `Portfolio Message from ${formState.name}`,
+      message: formState.message,
+    };
+
     try {
-      const response = await fetch("https://api.emailjs.com/api/v1.0/email/send", {
+      const sendToYou = fetch("https://api.emailjs.com/api/v1.0/email/send", {
         method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-        },
+        headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           service_id: "service_2clag0l",
           template_id: "template_t6wl4sn",
           user_id: "8sC3C8clGEfiA0SDU",
-          template_params: {
-            name: formState.name,
-            email: formState.email,
-            title: `Portfolio Message from ${formState.name}`,
-            message: formState.message,
-          },
+          template_params: templateParams,
         }),
       });
 
-      if (response.ok) {
+      const sendAutoReply = fetch("https://api.emailjs.com/api/v1.0/email/send", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          service_id: "service_2clag0l",
+          template_id: "template_dgvajw7",
+          user_id: "8sC3C8clGEfiA0SDU",
+          template_params: templateParams,
+        }),
+      });
+
+      const [res1, res2] = await Promise.all([sendToYou, sendAutoReply]);
+
+      if (res1.ok && res2.ok) {
         setStatusMsg("Message & Auto-Reply Sent!");
         setFormState({ name: "", email: "", message: "" });
       } else {
-        setStatusMsg("Failed to send. Please try again.");
+        setStatusMsg("Message sent, check Auto-Reply settings.");
       }
     } catch (error) {
       setStatusMsg("Network error. Please try again.");
@@ -407,6 +420,11 @@ export default function App() {
 
     setTimeout(() => setStatusMsg(""), 5000);
   };
+  
+  
+
+
+
   return (
     <div>
       {/* TOP GLOWING NAVBAR */}
