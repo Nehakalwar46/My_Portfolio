@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import "./App.css";
 import profilePhoto from "./assets/profile.jpeg";
 import contactp from "./assets/contact.gif";
-import resumedownload from "./assets/Main_Resume.pdf";
+import resumedownload from "./assets/My_Resume.pdf";
 
 const data = {
   brandPrefix: "n",
