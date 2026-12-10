@@ -389,9 +389,9 @@ export default function App() {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          service_id: "service_2clag0l",
-          template_id: "template_t6wl4sn",
-          user_id: "8sC3C8clGEfiA0SDU",
+          service_id: "service_irp5c5r",
+          template_id: "YOUR_CONTACT_TEMPLATE_ID",
+          user_id: "Yw39P1uj1uUSB2oTZ",
           template_params: templateParams,
         }),
       });
@@ -400,9 +400,9 @@ export default function App() {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          service_id: "service_2clag0l",
-          template_id: "template_dgvajw7",
-          user_id: "8sC3C8clGEfiA0SDU",
+          service_id: "service_irp5c5r",
+          template_id: "YOUR_AUTOREPLY_TEMPLATE_ID",
+          user_id: "Yw39P1uj1uUSB2oTZ",
           template_params: templateParams,
         }),
       });
@@ -420,9 +420,6 @@ export default function App() {
 
     setTimeout(() => setStatusMsg(""), 5000);
   };
-  
-  
-
 
 
   return (
