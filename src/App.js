@@ -377,7 +377,7 @@ export default function App() {
     setStatusMsg("Sending...");
 
     try {
-      const response = await fetch("https://formsubmit.co/ajax/nehakalwar192@gmail.com", {
+      const response = await fetch("https://formsubmit.co/ajax/2645d899e7909c2477f45d0f7efd9a98", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
