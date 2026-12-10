@@ -389,12 +389,13 @@ export default function App() {
           message: formState.message,
           _subject: `New Portfolio Message from ${formState.name}`,
           _captcha: "false",
+          _autoresponse: `Hi ${formState.name}, thank you for reaching out through my portfolio! I have received your message and will get back to you soon.\n\nBest regards,\nNeha Kalwar\nZoho & Software Developer\nhttps://thenehakalwar.com.np`,
         }),
       });
 
       const result = await response.json();
       if (result.success === "true" || result.success === true) {
-        setStatusMsg("Message Sent! Check Gmail to Activate");
+        setStatusMsg("Message Sent Successfully!");
         setFormState({ name: "", email: "", message: "" });
       } else {
         setStatusMsg("Failed to send. Try again.");
