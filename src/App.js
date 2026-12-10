@@ -377,36 +377,36 @@ export default function App() {
     setStatusMsg("Sending...");
 
     try {
-      const response = await fetch("https://formsubmit.co/ajax/2645d899e7909c2477f45d0f7efd9a98", {
+      const response = await fetch("https://api.emailjs.com/api/v1.0/email/send", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
-          Accept: "application/json",
         },
         body: JSON.stringify({
-          name: formState.name,
-          email: formState.email,
-          message: formState.message,
-          _subject: `New Portfolio Message from ${formState.name}`,
-          _captcha: "false",
-          _autoresponse: `Hi ${formState.name}, thank you for reaching out through my portfolio! I have received your message and will get back to you soon.\n\nBest regards,\nNeha Kalwar\nZoho & Software Developer\nhttps://thenehakalwar.com.np`,
+          service_id: "service_2clag0l",
+          template_id: "template_t6wl4sn",
+          user_id: "8sC3C8clGEfiA0SDU",
+          template_params: {
+            name: formState.name,
+            email: formState.email,
+            title: `Portfolio Message from ${formState.name}`,
+            message: formState.message,
+          },
         }),
       });
 
-      const result = await response.json();
-      if (result.success === "true" || result.success === true) {
-        setStatusMsg("Message Sent Successfully!");
+      if (response.ok) {
+        setStatusMsg("Message & Auto-Reply Sent!");
         setFormState({ name: "", email: "", message: "" });
       } else {
-        setStatusMsg("Failed to send. Try again.");
+        setStatusMsg("Failed to send. Please try again.");
       }
     } catch (error) {
-      setStatusMsg("Network error. Try again.");
+      setStatusMsg("Network error. Please try again.");
     }
 
     setTimeout(() => setStatusMsg(""), 5000);
   };
-
   return (
     <div>
       {/* TOP GLOWING NAVBAR */}
