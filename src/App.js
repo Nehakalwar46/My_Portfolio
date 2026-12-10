@@ -379,12 +379,13 @@ export default function App() {
     const templateParams = {
       name: formState.name,
       email: formState.email,
+      to_email: formState.email,
       title: `Portfolio Message from ${formState.name}`,
       message: formState.message,
     };
 
     try {
-      const sendToYou = fetch("https://api.emailjs.com/api/v1.0/email/send", {
+      const res1 = await fetch("https://api.emailjs.com/api/v1.0/email/send", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -395,7 +396,7 @@ export default function App() {
         }),
       });
 
-      const sendAutoReply = fetch("https://api.emailjs.com/api/v1.0/email/send", {
+      const res2 = await fetch("https://api.emailjs.com/api/v1.0/email/send", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -406,13 +407,12 @@ export default function App() {
         }),
       });
 
-      const [res1, res2] = await Promise.all([sendToYou, sendAutoReply]);
-
-      if (res1.ok && res2.ok) {
-        setStatusMsg("Message & Auto-Reply Sent!");
+      if (res1.ok) {
         setFormState({ name: "", email: "", message: "" });
+        setStatusMsg(res2.ok ? "Message & Auto-Reply Sent!" : "Sent! (Auto-Reply blocked)");
       } else {
-        setStatusMsg("Message sent, check Auto-Reply settings.");
+        const errText = await res1.text();
+        setStatusMsg(`Error: ${errText.slice(0, 35)}`);
       }
     } catch (error) {
       setStatusMsg("Network error. Please try again.");
