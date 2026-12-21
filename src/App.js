@@ -389,7 +389,7 @@ export default function App() {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          service_id: "service_irp5c5r",
+          service_id: "service_wkg7y2f",
           template_id: "template_ocppgds",
           user_id: "Yw39P1uj1uUSB2oTZ",
           template_params: templateParams,
@@ -400,7 +400,7 @@ export default function App() {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          service_id: "service_irp5c5r",
+          service_id: "service_wkg7y2f",
           template_id: "template_2srf6cu",
           user_id: "Yw39P1uj1uUSB2oTZ",
           template_params: templateParams,
